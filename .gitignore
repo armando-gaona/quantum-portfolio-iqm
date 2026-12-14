@@ -1,0 +1,17 @@
+# Prices are downloaded locally with data.py and not redistributed
+data/prices.csv
+
+# Never commit access tokens or credentials
+.env
+*token*
+*TOKEN*
+*secret*
+*credential*
+IQM Resonance*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

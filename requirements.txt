@@ -1,0 +1,9 @@
+# Python 3.12. Versions used in the experiment (December 2026).
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+qiskit==2.1.2
+qiskit-aer==0.17.2
+iqm-client[qiskit]==37.1.1
+yfinance==1.8.0
