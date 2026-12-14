@@ -191,7 +191,7 @@ Here γ landed exactly at the edge of the range, π. There is nothing special ab
 
 Taken together, every one of the 64 possible portfolios ends up with a mark proportional to its cost: good portfolios get one kind of mark, bad ones another. A link is not an extra qubit; on the chip it is an operation that couples two neighboring qubits.
 
-**3. Mix.** Every arrow tilts by 91° around a **horizontal** axis. This turns the hidden marks into **height**, that is, into probability. Because the six qubits are linked, the portfolios combine like waves: where the marks line up they **reinforce** each other, and where they clash they **cancel**. Done right, good portfolios come out more often. Without the mixing step, reading would give pure chance; with the wrong mixing angle, the marks barely show. That is why the mixing dial is tuned together with the marking dial.
+**3. Mix.** Every arrow turns by 91° around a **horizontal** axis (the violet line in the drawing). This turns the hidden marks into **height**, that is, into probability: Apple's qubit, on its own, would now read *buy* 94% of the time. Because the six qubits are linked, the portfolios combine like waves: where the marks line up they **reinforce** each other, and where they clash they **cancel**. Done right, good portfolios come out more often. Without the mixing step, reading would give pure chance; with the wrong mixing angle, the marks barely show. That is why the mixing dial is tuned together with the marking dial.
 
 The sphere picture shows a single qubit; with links, the six qubits can no longer be described one arrow at a time, which is exactly what lets the circuit treat portfolios as a whole.
 
